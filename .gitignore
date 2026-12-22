@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.local/
+*.log
+
+# Private projects, presets, recordings and local configuration
+*.flp
+*.fst
+*.wav
+*.mid
+*.zip
+*.bak
+.env
+.env.*
+mcp*.config.json

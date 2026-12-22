@@ -1,0 +1,2940 @@
+{
+  "schema_version": 1,
+  "tool_count": 64,
+  "tools": [
+    {
+      "name": "fl_analyze_render",
+      "inputSchema": {
+        "properties": {
+          "job_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Job Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "job_id"
+        ],
+        "title": "fl_analyze_renderArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_audio_analysis_capabilities",
+      "inputSchema": {
+        "properties": {},
+        "title": "fl_audio_analysis_capabilitiesArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_capabilities",
+      "inputSchema": {
+        "properties": {},
+        "title": "fl_capabilitiesArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_clone_pattern",
+      "inputSchema": {
+        "properties": {
+          "source": {
+            "minimum": 1,
+            "title": "Source",
+            "type": "integer"
+          },
+          "destination": {
+            "minimum": 1,
+            "title": "Destination",
+            "type": "integer"
+          },
+          "source_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Source Token",
+            "type": "string"
+          },
+          "destination_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Destination Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "source",
+          "destination",
+          "source_token",
+          "destination_token"
+        ],
+        "title": "fl_clone_patternArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_collect_project_copy",
+      "inputSchema": {
+        "properties": {
+          "job_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Job Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "job_id"
+        ],
+        "title": "fl_collect_project_copyArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_collect_render",
+      "inputSchema": {
+        "properties": {
+          "job_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Job Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "job_id"
+        ],
+        "title": "fl_collect_renderArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_color_target",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer",
+              "pattern"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "rgb": {
+            "maximum": 16777215,
+            "minimum": 0,
+            "title": "Rgb",
+            "type": "integer"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "scope",
+          "index",
+          "rgb",
+          "expected_token"
+        ],
+        "title": "fl_color_targetArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_connect_mixer_route",
+      "inputSchema": {
+        "properties": {
+          "source": {
+            "minimum": 0,
+            "title": "Source",
+            "type": "integer"
+          },
+          "destination": {
+            "minimum": 0,
+            "title": "Destination",
+            "type": "integer"
+          },
+          "level": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Level",
+            "type": "number"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "source",
+          "destination",
+          "level",
+          "expected_token"
+        ],
+        "title": "fl_connect_mixer_routeArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_connection_status",
+      "inputSchema": {
+        "properties": {},
+        "title": "fl_connection_statusArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_create_pattern",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 1,
+            "title": "Index",
+            "type": "integer"
+          },
+          "name": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Name",
+            "type": "string"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "index",
+          "name",
+          "expected_token"
+        ],
+        "title": "fl_create_patternArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_disconnect",
+      "inputSchema": {
+        "properties": {},
+        "title": "fl_disconnectArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_list_channels",
+      "inputSchema": {
+        "properties": {
+          "start": {
+            "default": 0,
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "limit": {
+            "default": 8,
+            "maximum": 16,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "fl_list_channelsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_list_mixer",
+      "inputSchema": {
+        "properties": {
+          "start": {
+            "default": 0,
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "limit": {
+            "default": 8,
+            "maximum": 16,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "fl_list_mixerArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_list_patterns",
+      "inputSchema": {
+        "properties": {
+          "start": {
+            "default": 0,
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "limit": {
+            "default": 8,
+            "maximum": 16,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "fl_list_patternsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_list_playlist_tracks",
+      "inputSchema": {
+        "properties": {
+          "start": {
+            "default": 1,
+            "maximum": 128,
+            "minimum": 1,
+            "title": "Start",
+            "type": "integer"
+          },
+          "limit": {
+            "default": 8,
+            "maximum": 16,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "fl_list_playlist_tracksArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_list_plugin_parameters",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          },
+          "slot": {
+            "default": -1,
+            "maximum": 9,
+            "minimum": -1,
+            "title": "Slot",
+            "type": "integer"
+          },
+          "start": {
+            "default": 0,
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "limit": {
+            "default": 8,
+            "maximum": 16,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "scope",
+          "index",
+          "expected_token"
+        ],
+        "title": "fl_list_plugin_parametersArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_open_piano",
+      "inputSchema": {
+        "properties": {
+          "channel": {
+            "minimum": 0,
+            "title": "Channel",
+            "type": "integer"
+          },
+          "pattern": {
+            "minimum": 1,
+            "title": "Pattern",
+            "type": "integer"
+          },
+          "expected_channel_name": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Expected Channel Name",
+            "type": "string"
+          },
+          "expected_pattern_name": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Expected Pattern Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "channel",
+          "pattern",
+          "expected_channel_name",
+          "expected_pattern_name"
+        ],
+        "title": "fl_open_pianoArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_open_plugin",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          },
+          "slot": {
+            "default": -1,
+            "maximum": 9,
+            "minimum": -1,
+            "title": "Slot",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "scope",
+          "index",
+          "expected_token"
+        ],
+        "title": "fl_open_pluginArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_accept_result",
+      "inputSchema": {
+        "properties": {
+          "job_id": {
+            "title": "Job Id",
+            "type": "string"
+          },
+          "result_json": {
+            "maxLength": 16000,
+            "title": "Result Json",
+            "type": "string"
+          }
+        },
+        "required": [
+          "job_id",
+          "result_json"
+        ],
+        "title": "fl_piano_accept_resultArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_cancel",
+      "inputSchema": {
+        "properties": {
+          "job_id": {
+            "title": "Job Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "job_id"
+        ],
+        "title": "fl_piano_cancelArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_collect_result",
+      "inputSchema": {
+        "properties": {
+          "job_id": {
+            "title": "Job Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "job_id"
+        ],
+        "title": "fl_piano_collect_resultArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_prepare_append",
+      "inputSchema": {
+        "$defs": {
+          "PianoNote": {
+            "additionalProperties": false,
+            "properties": {
+              "pitch": {
+                "maximum": 127,
+                "minimum": 0,
+                "title": "Pitch",
+                "type": "integer"
+              },
+              "time_ticks": {
+                "maximum": 2147483647,
+                "minimum": 0,
+                "title": "Time Ticks",
+                "type": "integer"
+              },
+              "length_ticks": {
+                "maximum": 2147483647,
+                "minimum": 1,
+                "title": "Length Ticks",
+                "type": "integer"
+              },
+              "velocity": {
+                "default": 0.8,
+                "maximum": 1,
+                "minimum": 0,
+                "title": "Velocity",
+                "type": "number"
+              },
+              "pan": {
+                "default": 0.5,
+                "maximum": 1,
+                "minimum": 0,
+                "title": "Pan",
+                "type": "number"
+              },
+              "color": {
+                "default": 0,
+                "maximum": 15,
+                "minimum": 0,
+                "title": "Color",
+                "type": "integer"
+              },
+              "muted": {
+                "default": false,
+                "title": "Muted",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "pitch",
+              "time_ticks",
+              "length_ticks"
+            ],
+            "title": "PianoNote",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "snapshot_id": {
+            "title": "Snapshot Id",
+            "type": "string"
+          },
+          "notes": {
+            "items": {
+              "$ref": "#/$defs/PianoNote"
+            },
+            "maxItems": 512,
+            "minItems": 1,
+            "title": "Notes",
+            "type": "array"
+          }
+        },
+        "required": [
+          "snapshot_id",
+          "notes"
+        ],
+        "title": "fl_piano_prepare_appendArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_prepare_delete",
+      "inputSchema": {
+        "properties": {
+          "snapshot_id": {
+            "title": "Snapshot Id",
+            "type": "string"
+          },
+          "note_indices": {
+            "items": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "maxItems": 512,
+            "minItems": 1,
+            "title": "Note Indices",
+            "type": "array"
+          }
+        },
+        "required": [
+          "snapshot_id",
+          "note_indices"
+        ],
+        "title": "fl_piano_prepare_deleteArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_prepare_edit",
+      "inputSchema": {
+        "$defs": {
+          "PianoChange": {
+            "additionalProperties": false,
+            "properties": {
+              "note_index": {
+                "maximum": 511,
+                "minimum": 0,
+                "title": "Note Index",
+                "type": "integer"
+              },
+              "pitch": {
+                "anyOf": [
+                  {
+                    "maximum": 127,
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Pitch"
+              },
+              "time_ticks": {
+                "anyOf": [
+                  {
+                    "maximum": 2147483647,
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Time Ticks"
+              },
+              "length_ticks": {
+                "anyOf": [
+                  {
+                    "maximum": 2147483647,
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Length Ticks"
+              },
+              "velocity": {
+                "anyOf": [
+                  {
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Velocity"
+              },
+              "pan": {
+                "anyOf": [
+                  {
+                    "maximum": 1,
+                    "minimum": 0,
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Pan"
+              },
+              "color": {
+                "anyOf": [
+                  {
+                    "maximum": 15,
+                    "minimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Color"
+              },
+              "muted": {
+                "anyOf": [
+                  {
+                    "type": "boolean"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Muted"
+              }
+            },
+            "required": [
+              "note_index"
+            ],
+            "title": "PianoChange",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "snapshot_id": {
+            "title": "Snapshot Id",
+            "type": "string"
+          },
+          "changes": {
+            "items": {
+              "$ref": "#/$defs/PianoChange"
+            },
+            "maxItems": 512,
+            "minItems": 1,
+            "title": "Changes",
+            "type": "array"
+          }
+        },
+        "required": [
+          "snapshot_id",
+          "changes"
+        ],
+        "title": "fl_piano_prepare_editArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_prepare_read",
+      "inputSchema": {
+        "properties": {
+          "target_label": {
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Target Label",
+            "type": "string"
+          }
+        },
+        "required": [
+          "target_label"
+        ],
+        "title": "fl_piano_prepare_readArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_prepare_restore",
+      "inputSchema": {
+        "properties": {
+          "edit_id": {
+            "title": "Edit Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "edit_id"
+        ],
+        "title": "fl_piano_prepare_restoreArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_piano_status",
+      "inputSchema": {
+        "properties": {},
+        "title": "fl_piano_statusArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_prepare_project_copy",
+      "inputSchema": {
+        "properties": {
+          "label": {
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,47}$",
+            "title": "Label",
+            "type": "string"
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "title": "fl_prepare_project_copyArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_prepare_render",
+      "inputSchema": {
+        "properties": {
+          "project_job_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Project Job Id",
+            "type": "string"
+          },
+          "sample_rate": {
+            "default": 44100,
+            "maximum": 192000,
+            "minimum": 8000,
+            "title": "Sample Rate",
+            "type": "integer"
+          },
+          "channels": {
+            "default": 2,
+            "maximum": 2,
+            "minimum": 1,
+            "title": "Channels",
+            "type": "integer"
+          },
+          "max_silence_seconds": {
+            "default": 2.0,
+            "maximum": 600,
+            "minimum": 0,
+            "title": "Max Silence Seconds",
+            "type": "number"
+          },
+          "tail_mode": {
+            "default": "cut",
+            "enum": [
+              "cut",
+              "leave",
+              "wrap"
+            ],
+            "title": "Tail Mode",
+            "type": "string"
+          },
+          "max_tail_seconds": {
+            "default": 10.0,
+            "exclusiveMinimum": 0,
+            "maximum": 60,
+            "title": "Max Tail Seconds",
+            "type": "number"
+          }
+        },
+        "required": [
+          "project_job_id"
+        ],
+        "title": "fl_prepare_renderArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_prepare_selection_render",
+      "inputSchema": {
+        "properties": {
+          "project_job_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Project Job Id",
+            "type": "string"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          },
+          "selection_duration_seconds": {
+            "exclusiveMinimum": 0,
+            "maximum": 600,
+            "title": "Selection Duration Seconds",
+            "type": "number"
+          },
+          "sample_rate": {
+            "default": 44100,
+            "maximum": 192000,
+            "minimum": 8000,
+            "title": "Sample Rate",
+            "type": "integer"
+          },
+          "channels": {
+            "default": 2,
+            "maximum": 2,
+            "minimum": 1,
+            "title": "Channels",
+            "type": "integer"
+          },
+          "max_silence_seconds": {
+            "default": 2.0,
+            "maximum": 600,
+            "minimum": 0,
+            "title": "Max Silence Seconds",
+            "type": "number"
+          },
+          "tail_mode": {
+            "default": "cut",
+            "enum": [
+              "cut",
+              "leave",
+              "wrap"
+            ],
+            "title": "Tail Mode",
+            "type": "string"
+          },
+          "max_tail_seconds": {
+            "default": 10.0,
+            "exclusiveMinimum": 0,
+            "maximum": 60,
+            "title": "Max Tail Seconds",
+            "type": "number"
+          }
+        },
+        "required": [
+          "project_job_id",
+          "expected_token",
+          "selection_duration_seconds"
+        ],
+        "title": "fl_prepare_selection_renderArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_arrangement",
+      "inputSchema": {
+        "properties": {},
+        "title": "fl_read_arrangementArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_audio_levels",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "default": 0,
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          }
+        },
+        "title": "fl_read_audio_levelsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_mixer_route",
+      "inputSchema": {
+        "properties": {
+          "source": {
+            "minimum": 0,
+            "title": "Source",
+            "type": "integer"
+          },
+          "destination": {
+            "minimum": 0,
+            "title": "Destination",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "source",
+          "destination"
+        ],
+        "title": "fl_read_mixer_routeArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_plugin",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "slot": {
+            "default": -1,
+            "maximum": 9,
+            "minimum": -1,
+            "title": "Slot",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "scope",
+          "index"
+        ],
+        "title": "fl_read_pluginArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_plugin_parameter",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "parameter": {
+            "exclusiveMaximum": 65536,
+            "minimum": 0,
+            "title": "Parameter",
+            "type": "integer"
+          },
+          "slot": {
+            "default": -1,
+            "maximum": 9,
+            "minimum": -1,
+            "title": "Slot",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "scope",
+          "index",
+          "parameter"
+        ],
+        "title": "fl_read_plugin_parameterArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_solo_bank",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer"
+            ],
+            "title": "Scope",
+            "type": "string"
+          }
+        },
+        "required": [
+          "scope"
+        ],
+        "title": "fl_read_solo_bankArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_state",
+      "inputSchema": {
+        "properties": {},
+        "title": "fl_read_stateArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_steps",
+      "inputSchema": {
+        "properties": {
+          "channel": {
+            "minimum": 0,
+            "title": "Channel",
+            "type": "integer"
+          },
+          "pattern": {
+            "minimum": 1,
+            "title": "Pattern",
+            "type": "integer"
+          },
+          "start": {
+            "default": 0,
+            "maximum": 63,
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "length": {
+            "default": 16,
+            "maximum": 64,
+            "minimum": 1,
+            "title": "Length",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "channel",
+          "pattern"
+        ],
+        "title": "fl_read_stepsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_read_target",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer",
+              "pattern"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "scope",
+          "index"
+        ],
+        "title": "fl_read_targetArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_reconnect",
+      "inputSchema": {
+        "properties": {},
+        "title": "fl_reconnectArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_rename_target",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer",
+              "pattern"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "name": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Name",
+            "type": "string"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "scope",
+          "index",
+          "name",
+          "expected_token"
+        ],
+        "title": "fl_rename_targetArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_revert_edit",
+      "inputSchema": {
+        "properties": {
+          "edit_id": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Edit Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "edit_id"
+        ],
+        "title": "fl_revert_editArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_route_channel",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "destination": {
+            "minimum": 0,
+            "title": "Destination",
+            "type": "integer"
+          },
+          "expected_destination_name": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Expected Destination Name",
+            "type": "string"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "index",
+          "destination",
+          "expected_destination_name",
+          "expected_token"
+        ],
+        "title": "fl_route_channelArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_select_pattern",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 1,
+            "title": "Index",
+            "type": "integer"
+          },
+          "expected_current": {
+            "minimum": 1,
+            "title": "Expected Current",
+            "type": "integer"
+          },
+          "expected_name": {
+            "maxLength": 80,
+            "minLength": 1,
+            "title": "Expected Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "index",
+          "expected_current",
+          "expected_name"
+        ],
+        "title": "fl_select_patternArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_channel_mute",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "value": {
+            "title": "Value",
+            "type": "boolean"
+          },
+          "expected_name": {
+            "title": "Expected Name",
+            "type": "string"
+          },
+          "expected_value": {
+            "title": "Expected Value",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "index",
+          "value",
+          "expected_name",
+          "expected_value"
+        ],
+        "title": "fl_set_channel_muteArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_channel_pan",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "value": {
+            "maximum": 1,
+            "minimum": -1,
+            "title": "Value",
+            "type": "number"
+          },
+          "expected_name": {
+            "title": "Expected Name",
+            "type": "string"
+          },
+          "expected_value": {
+            "maximum": 1,
+            "minimum": -1,
+            "title": "Expected Value",
+            "type": "number"
+          }
+        },
+        "required": [
+          "index",
+          "value",
+          "expected_name",
+          "expected_value"
+        ],
+        "title": "fl_set_channel_panArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_channel_volume",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "value": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Value",
+            "type": "number"
+          },
+          "expected_name": {
+            "title": "Expected Name",
+            "type": "string"
+          },
+          "expected_value": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Expected Value",
+            "type": "number"
+          }
+        },
+        "required": [
+          "index",
+          "value",
+          "expected_name",
+          "expected_value"
+        ],
+        "title": "fl_set_channel_volumeArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_mixer_mute",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "value": {
+            "title": "Value",
+            "type": "boolean"
+          },
+          "expected_name": {
+            "title": "Expected Name",
+            "type": "string"
+          },
+          "expected_value": {
+            "title": "Expected Value",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "index",
+          "value",
+          "expected_name",
+          "expected_value"
+        ],
+        "title": "fl_set_mixer_muteArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_mixer_pan",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "value": {
+            "maximum": 1,
+            "minimum": -1,
+            "title": "Value",
+            "type": "number"
+          },
+          "expected_name": {
+            "title": "Expected Name",
+            "type": "string"
+          },
+          "expected_value": {
+            "maximum": 1,
+            "minimum": -1,
+            "title": "Expected Value",
+            "type": "number"
+          }
+        },
+        "required": [
+          "index",
+          "value",
+          "expected_name",
+          "expected_value"
+        ],
+        "title": "fl_set_mixer_panArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_mixer_volume",
+      "inputSchema": {
+        "properties": {
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "value": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Value",
+            "type": "number"
+          },
+          "expected_name": {
+            "title": "Expected Name",
+            "type": "string"
+          },
+          "expected_value": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Expected Value",
+            "type": "number"
+          }
+        },
+        "required": [
+          "index",
+          "value",
+          "expected_name",
+          "expected_value"
+        ],
+        "title": "fl_set_mixer_volumeArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_playback_mode",
+      "inputSchema": {
+        "properties": {
+          "mode": {
+            "enum": [
+              "pattern",
+              "song"
+            ],
+            "title": "Mode",
+            "type": "string"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "mode",
+          "expected_token"
+        ],
+        "title": "fl_set_playback_modeArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_plugin_parameter",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "parameter": {
+            "exclusiveMaximum": 65536,
+            "minimum": 0,
+            "title": "Parameter",
+            "type": "integer"
+          },
+          "value": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Value",
+            "type": "number"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          },
+          "slot": {
+            "default": -1,
+            "maximum": 9,
+            "minimum": -1,
+            "title": "Slot",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "scope",
+          "index",
+          "parameter",
+          "value",
+          "expected_token"
+        ],
+        "title": "fl_set_plugin_parameterArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_song_position",
+      "inputSchema": {
+        "properties": {
+          "position_ticks": {
+            "maximum": 2147483647,
+            "minimum": 0,
+            "title": "Position Ticks",
+            "type": "integer"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "position_ticks",
+          "expected_token"
+        ],
+        "title": "fl_set_song_positionArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_set_tempo",
+      "inputSchema": {
+        "properties": {
+          "bpm": {
+            "maximum": 522,
+            "minimum": 10,
+            "title": "Bpm",
+            "type": "number"
+          }
+        },
+        "required": [
+          "bpm"
+        ],
+        "title": "fl_set_tempoArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_solo_target",
+      "inputSchema": {
+        "properties": {
+          "scope": {
+            "enum": [
+              "channel",
+              "mixer"
+            ],
+            "title": "Scope",
+            "type": "string"
+          },
+          "index": {
+            "minimum": 0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "scope",
+          "index",
+          "expected_token"
+        ],
+        "title": "fl_solo_targetArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_song_begin",
+      "inputSchema": {
+        "properties": {
+          "workflow_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Workflow Id",
+            "type": "string"
+          },
+          "expected_revision": {
+            "maximum": 256,
+            "minimum": 1,
+            "title": "Expected Revision",
+            "type": "integer"
+          },
+          "step_id": {
+            "maxLength": 32,
+            "minLength": 1,
+            "title": "Step Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "workflow_id",
+          "expected_revision",
+          "step_id"
+        ],
+        "title": "fl_song_beginArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_song_checkpoint",
+      "inputSchema": {
+        "$defs": {
+          "CheckpointEvidence": {
+            "additionalProperties": false,
+            "properties": {
+              "ui_observation": {
+                "maxLength": 1000,
+                "minLength": 10,
+                "title": "Ui Observation",
+                "type": "string"
+              },
+              "piano_snapshots": {
+                "maxProperties": 5,
+                "patternProperties": {
+                  "^[a-z][a-z0-9_]{0,23}$": {
+                    "pattern": "^[0-9a-f]{32}$",
+                    "type": "string"
+                  }
+                },
+                "title": "Piano Snapshots",
+                "type": "object"
+              },
+              "project_job_id": {
+                "anyOf": [
+                  {
+                    "pattern": "^[0-9a-f]{32}$",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Project Job Id"
+              },
+              "render_job_id": {
+                "anyOf": [
+                  {
+                    "pattern": "^[0-9a-f]{32}$",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Render Job Id"
+              },
+              "receipt_ids": {
+                "items": {
+                  "maxLength": 128,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "maxItems": 32,
+                "title": "Receipt Ids",
+                "type": "array"
+              },
+              "listening": {
+                "default": "not_assessed",
+                "enum": [
+                  "not_assessed",
+                  "passed",
+                  "needs_review"
+                ],
+                "title": "Listening",
+                "type": "string"
+              }
+            },
+            "required": [
+              "ui_observation"
+            ],
+            "title": "CheckpointEvidence",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "workflow_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Workflow Id",
+            "type": "string"
+          },
+          "expected_revision": {
+            "maximum": 256,
+            "minimum": 1,
+            "title": "Expected Revision",
+            "type": "integer"
+          },
+          "attempt_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Attempt Id",
+            "type": "string"
+          },
+          "evidence": {
+            "$ref": "#/$defs/CheckpointEvidence"
+          }
+        },
+        "required": [
+          "workflow_id",
+          "expected_revision",
+          "attempt_id",
+          "evidence"
+        ],
+        "title": "fl_song_checkpointArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_song_create",
+      "inputSchema": {
+        "$defs": {
+          "Part": {
+            "additionalProperties": false,
+            "properties": {
+              "role": {
+                "pattern": "^[a-z][a-z0-9_]{0,23}$",
+                "title": "Role",
+                "type": "string"
+              },
+              "notes": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "$ref": "#/$defs/SongNote"
+                    },
+                    "maxItems": 512,
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Notes"
+              },
+              "steps": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "type": "boolean"
+                    },
+                    "maxItems": 64,
+                    "minItems": 1,
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Steps"
+              }
+            },
+            "required": [
+              "role"
+            ],
+            "title": "Part",
+            "type": "object"
+          },
+          "Section": {
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]+$",
+                "title": "Name",
+                "type": "string"
+              },
+              "purpose": {
+                "enum": [
+                  "intro",
+                  "main",
+                  "variation",
+                  "outro"
+                ],
+                "title": "Purpose",
+                "type": "string"
+              },
+              "pattern": {
+                "maximum": 999,
+                "minimum": 1,
+                "title": "Pattern",
+                "type": "integer"
+              },
+              "repeats": {
+                "default": 1,
+                "maximum": 32,
+                "minimum": 1,
+                "title": "Repeats",
+                "type": "integer"
+              },
+              "playlist_track": {
+                "default": 1,
+                "maximum": 128,
+                "minimum": 1,
+                "title": "Playlist Track",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "name",
+              "purpose",
+              "pattern"
+            ],
+            "title": "Section",
+            "type": "object"
+          },
+          "SongNote": {
+            "additionalProperties": false,
+            "properties": {
+              "pitch": {
+                "maximum": 127,
+                "minimum": 0,
+                "title": "Pitch",
+                "type": "integer"
+              },
+              "time_ticks": {
+                "maximum": 2147483647,
+                "minimum": 0,
+                "title": "Time Ticks",
+                "type": "integer"
+              },
+              "length_ticks": {
+                "maximum": 2147483647,
+                "minimum": 1,
+                "title": "Length Ticks",
+                "type": "integer"
+              },
+              "velocity": {
+                "default": 0.8,
+                "maximum": 1,
+                "minimum": 0,
+                "title": "Velocity",
+                "type": "number"
+              },
+              "pan": {
+                "default": 0.5,
+                "maximum": 1,
+                "minimum": 0,
+                "title": "Pan",
+                "type": "number"
+              },
+              "color": {
+                "default": 0,
+                "maximum": 15,
+                "minimum": 0,
+                "title": "Color",
+                "type": "integer"
+              },
+              "muted": {
+                "default": false,
+                "title": "Muted",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "pitch",
+              "time_ticks",
+              "length_ticks"
+            ],
+            "title": "SongNote",
+            "type": "object"
+          },
+          "SongPattern": {
+            "additionalProperties": false,
+            "properties": {
+              "slot": {
+                "maximum": 999,
+                "minimum": 1,
+                "title": "Slot",
+                "type": "integer"
+              },
+              "name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]+$",
+                "title": "Name",
+                "type": "string"
+              },
+              "bars": {
+                "maximum": 4,
+                "minimum": 1,
+                "title": "Bars",
+                "type": "integer"
+              },
+              "parts": {
+                "items": {
+                  "$ref": "#/$defs/Part"
+                },
+                "maxItems": 5,
+                "minItems": 1,
+                "title": "Parts",
+                "type": "array"
+              }
+            },
+            "required": [
+              "slot",
+              "name",
+              "bars",
+              "parts"
+            ],
+            "title": "SongPattern",
+            "type": "object"
+          },
+          "SongPlan": {
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,47}$",
+                "title": "Label",
+                "type": "string"
+              },
+              "tempo_bpm": {
+                "maximum": 522,
+                "minimum": 10,
+                "title": "Tempo Bpm",
+                "type": "number"
+              },
+              "ppq": {
+                "default": 96,
+                "maximum": 9600,
+                "minimum": 1,
+                "title": "Ppq",
+                "type": "integer"
+              },
+              "voices": {
+                "items": {
+                  "$ref": "#/$defs/Voice"
+                },
+                "maxItems": 5,
+                "minItems": 1,
+                "title": "Voices",
+                "type": "array"
+              },
+              "patterns": {
+                "items": {
+                  "$ref": "#/$defs/SongPattern"
+                },
+                "maxItems": 8,
+                "minItems": 1,
+                "title": "Patterns",
+                "type": "array"
+              },
+              "sections": {
+                "items": {
+                  "$ref": "#/$defs/Section"
+                },
+                "maxItems": 8,
+                "minItems": 4,
+                "title": "Sections",
+                "type": "array"
+              }
+            },
+            "required": [
+              "label",
+              "tempo_bpm",
+              "voices",
+              "patterns",
+              "sections"
+            ],
+            "title": "SongPlan",
+            "type": "object"
+          },
+          "Voice": {
+            "additionalProperties": false,
+            "properties": {
+              "role": {
+                "pattern": "^[a-z][a-z0-9_]{0,23}$",
+                "title": "Role",
+                "type": "string"
+              },
+              "channel": {
+                "maximum": 4095,
+                "minimum": 0,
+                "title": "Channel",
+                "type": "integer"
+              },
+              "name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]+$",
+                "title": "Name",
+                "type": "string"
+              },
+              "mixer": {
+                "maximum": 4095,
+                "minimum": 0,
+                "title": "Mixer",
+                "type": "integer"
+              },
+              "mixer_name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]+$",
+                "title": "Mixer Name",
+                "type": "string"
+              },
+              "volume": {
+                "maximum": 1,
+                "minimum": 0,
+                "title": "Volume",
+                "type": "number"
+              },
+              "pan": {
+                "default": 0.0,
+                "maximum": 1,
+                "minimum": -1,
+                "title": "Pan",
+                "type": "number"
+              }
+            },
+            "required": [
+              "role",
+              "channel",
+              "name",
+              "mixer",
+              "mixer_name",
+              "volume"
+            ],
+            "title": "Voice",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "plan": {
+            "$ref": "#/$defs/SongPlan"
+          }
+        },
+        "required": [
+          "plan"
+        ],
+        "title": "fl_song_createArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_song_list",
+      "inputSchema": {
+        "properties": {
+          "start": {
+            "default": 0,
+            "maximum": 128,
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "limit": {
+            "default": 8,
+            "maximum": 16,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "fl_song_listArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_song_recover",
+      "inputSchema": {
+        "properties": {
+          "workflow_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Workflow Id",
+            "type": "string"
+          },
+          "expected_revision": {
+            "maximum": 256,
+            "minimum": 1,
+            "title": "Expected Revision",
+            "type": "integer"
+          },
+          "action": {
+            "default": "observe",
+            "enum": [
+              "observe",
+              "abandon"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "required": [
+          "workflow_id",
+          "expected_revision"
+        ],
+        "title": "fl_song_recoverArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_song_status",
+      "inputSchema": {
+        "properties": {
+          "workflow_id": {
+            "pattern": "^[0-9a-f]{32}$",
+            "title": "Workflow Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "workflow_id"
+        ],
+        "title": "fl_song_statusArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_song_validate_plan",
+      "inputSchema": {
+        "$defs": {
+          "Part": {
+            "additionalProperties": false,
+            "properties": {
+              "role": {
+                "pattern": "^[a-z][a-z0-9_]{0,23}$",
+                "title": "Role",
+                "type": "string"
+              },
+              "notes": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "$ref": "#/$defs/SongNote"
+                    },
+                    "maxItems": 512,
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Notes"
+              },
+              "steps": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "type": "boolean"
+                    },
+                    "maxItems": 64,
+                    "minItems": 1,
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Steps"
+              }
+            },
+            "required": [
+              "role"
+            ],
+            "title": "Part",
+            "type": "object"
+          },
+          "Section": {
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]+$",
+                "title": "Name",
+                "type": "string"
+              },
+              "purpose": {
+                "enum": [
+                  "intro",
+                  "main",
+                  "variation",
+                  "outro"
+                ],
+                "title": "Purpose",
+                "type": "string"
+              },
+              "pattern": {
+                "maximum": 999,
+                "minimum": 1,
+                "title": "Pattern",
+                "type": "integer"
+              },
+              "repeats": {
+                "default": 1,
+                "maximum": 32,
+                "minimum": 1,
+                "title": "Repeats",
+                "type": "integer"
+              },
+              "playlist_track": {
+                "default": 1,
+                "maximum": 128,
+                "minimum": 1,
+                "title": "Playlist Track",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "name",
+              "purpose",
+              "pattern"
+            ],
+            "title": "Section",
+            "type": "object"
+          },
+          "SongNote": {
+            "additionalProperties": false,
+            "properties": {
+              "pitch": {
+                "maximum": 127,
+                "minimum": 0,
+                "title": "Pitch",
+                "type": "integer"
+              },
+              "time_ticks": {
+                "maximum": 2147483647,
+                "minimum": 0,
+                "title": "Time Ticks",
+                "type": "integer"
+              },
+              "length_ticks": {
+                "maximum": 2147483647,
+                "minimum": 1,
+                "title": "Length Ticks",
+                "type": "integer"
+              },
+              "velocity": {
+                "default": 0.8,
+                "maximum": 1,
+                "minimum": 0,
+                "title": "Velocity",
+                "type": "number"
+              },
+              "pan": {
+                "default": 0.5,
+                "maximum": 1,
+                "minimum": 0,
+                "title": "Pan",
+                "type": "number"
+              },
+              "color": {
+                "default": 0,
+                "maximum": 15,
+                "minimum": 0,
+                "title": "Color",
+                "type": "integer"
+              },
+              "muted": {
+                "default": false,
+                "title": "Muted",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "pitch",
+              "time_ticks",
+              "length_ticks"
+            ],
+            "title": "SongNote",
+            "type": "object"
+          },
+          "SongPattern": {
+            "additionalProperties": false,
+            "properties": {
+              "slot": {
+                "maximum": 999,
+                "minimum": 1,
+                "title": "Slot",
+                "type": "integer"
+              },
+              "name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]+$",
+                "title": "Name",
+                "type": "string"
+              },
+              "bars": {
+                "maximum": 4,
+                "minimum": 1,
+                "title": "Bars",
+                "type": "integer"
+              },
+              "parts": {
+                "items": {
+                  "$ref": "#/$defs/Part"
+                },
+                "maxItems": 5,
+                "minItems": 1,
+                "title": "Parts",
+                "type": "array"
+              }
+            },
+            "required": [
+              "slot",
+              "name",
+              "bars",
+              "parts"
+            ],
+            "title": "SongPattern",
+            "type": "object"
+          },
+          "SongPlan": {
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,47}$",
+                "title": "Label",
+                "type": "string"
+              },
+              "tempo_bpm": {
+                "maximum": 522,
+                "minimum": 10,
+                "title": "Tempo Bpm",
+                "type": "number"
+              },
+              "ppq": {
+                "default": 96,
+                "maximum": 9600,
+                "minimum": 1,
+                "title": "Ppq",
+                "type": "integer"
+              },
+              "voices": {
+                "items": {
+                  "$ref": "#/$defs/Voice"
+                },
+                "maxItems": 5,
+                "minItems": 1,
+                "title": "Voices",
+                "type": "array"
+              },
+              "patterns": {
+                "items": {
+                  "$ref": "#/$defs/SongPattern"
+                },
+                "maxItems": 8,
+                "minItems": 1,
+                "title": "Patterns",
+                "type": "array"
+              },
+              "sections": {
+                "items": {
+                  "$ref": "#/$defs/Section"
+                },
+                "maxItems": 8,
+                "minItems": 4,
+                "title": "Sections",
+                "type": "array"
+              }
+            },
+            "required": [
+              "label",
+              "tempo_bpm",
+              "voices",
+              "patterns",
+              "sections"
+            ],
+            "title": "SongPlan",
+            "type": "object"
+          },
+          "Voice": {
+            "additionalProperties": false,
+            "properties": {
+              "role": {
+                "pattern": "^[a-z][a-z0-9_]{0,23}$",
+                "title": "Role",
+                "type": "string"
+              },
+              "channel": {
+                "maximum": 4095,
+                "minimum": 0,
+                "title": "Channel",
+                "type": "integer"
+              },
+              "name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]+$",
+                "title": "Name",
+                "type": "string"
+              },
+              "mixer": {
+                "maximum": 4095,
+                "minimum": 0,
+                "title": "Mixer",
+                "type": "integer"
+              },
+              "mixer_name": {
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]+$",
+                "title": "Mixer Name",
+                "type": "string"
+              },
+              "volume": {
+                "maximum": 1,
+                "minimum": 0,
+                "title": "Volume",
+                "type": "number"
+              },
+              "pan": {
+                "default": 0.0,
+                "maximum": 1,
+                "minimum": -1,
+                "title": "Pan",
+                "type": "number"
+              }
+            },
+            "required": [
+              "role",
+              "channel",
+              "name",
+              "mixer",
+              "mixer_name",
+              "volume"
+            ],
+            "title": "Voice",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "plan": {
+            "$ref": "#/$defs/SongPlan"
+          }
+        },
+        "required": [
+          "plan"
+        ],
+        "title": "fl_song_validate_planArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_transport",
+      "inputSchema": {
+        "properties": {
+          "action": {
+            "enum": [
+              "play",
+              "stop"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "title": "fl_transportArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "fl_write_steps",
+      "inputSchema": {
+        "properties": {
+          "channel": {
+            "minimum": 0,
+            "title": "Channel",
+            "type": "integer"
+          },
+          "pattern": {
+            "minimum": 1,
+            "title": "Pattern",
+            "type": "integer"
+          },
+          "start": {
+            "maximum": 63,
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "steps": {
+            "items": {
+              "type": "boolean"
+            },
+            "maxItems": 64,
+            "minItems": 1,
+            "title": "Steps",
+            "type": "array"
+          },
+          "expected_token": {
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Expected Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "channel",
+          "pattern",
+          "start",
+          "steps",
+          "expected_token"
+        ],
+        "title": "fl_write_stepsArguments",
+        "type": "object"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "contract_sha256": "2373334bef2d6fb477116d190d72b07069e790841e6e57413ceb44d4fcce408e",
+  "scope": "public schemas and annotations; does not verify runtime behavior"
+}
